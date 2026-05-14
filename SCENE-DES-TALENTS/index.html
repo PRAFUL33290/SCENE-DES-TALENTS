@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SCÈNE DES TALENTS</title>
+  <meta name="description" content="Organisation de la Scène des Talents — vendredi 19 juin" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Vendredi 19 juin</p>
+      <h1>🎭 SCÈNE DES TALENTS</h1>
+      <p class="lead">Tableau d’organisation des enfants, scènes libres, scènes imposées, musiques et remarques.</p>
+      <div class="rules">
+        <span>✅ 2 scènes libres max</span>
+        <span>⭐ + 1 scène imposée</span>
+        <span>🎤 Danse · Chant · Gym · Roller · Théâtre…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats" id="stats"></section>
+
+    <section class="panel">
+      <div class="panel__top">
+        <div>
+          <h2>Participants</h2>
+          <p>Recherche par prénom, activité, musique ou remarque.</p>
+        </div>
+        <div class="controls">
+          <input id="search" type="search" placeholder="Rechercher…" />
+          <select id="filter">
+            <option value="">Toutes les activités</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th><th>Prénom</th><th>Total</th><th>Scènes imposées</th><th>Scène 1</th><th>Scène 2</th><th>Musique / détails</th><th>Remarques</th>
+            </tr>
+          </thead>
+          <tbody id="table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel grid-two">
+      <div>
+        <h2>Synthèse par activité</h2>
+        <div id="activityList" class="activity-list"></div>
+      </div>
+      <div>
+        <h2>Points à surveiller</h2>
+        <ul class="notes">
+          <li>Vérifier les présences incertaines avant de figer l’ordre de passage.</li>
+          <li>Uniformiser l’écriture de <strong>Capoeira</strong> dans le tableau.</li>
+          <li>Préparer une playlist avec les musiques : <strong>SPA</strong>, <strong>Gozalo</strong>, <strong>Mortel — Adel</strong>, <strong>Oh Mama Tetema</strong>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>Créé pour l’organisation de la Scène des Talents.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

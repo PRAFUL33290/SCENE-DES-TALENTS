@@ -1,0 +1,789 @@
+{
+  "meta": {
+    "titre": "SCÈNE DES TALENTS",
+    "date": "Vendredi 19 juin",
+    "total_enfants": 47,
+    "regle": "2 scènes libres maximum + 1 scène imposée maximum",
+    "imposees": [
+      "Quinzaine de l'égalité",
+      "Oh Mama Tetema",
+      "Capoeira"
+    ],
+    "resume_activites": [
+      [
+        "Gym",
+        22
+      ],
+      [
+        "Danse",
+        15
+      ],
+      [
+        "Quinzaine de l'égalité",
+        14
+      ],
+      [
+        "Théâtre",
+        11
+      ],
+      [
+        "Capoeira",
+        7
+      ],
+      [
+        "Chant",
+        7
+      ],
+      [
+        "Oh Mama Tetema",
+        5
+      ],
+      [
+        "Scène des talents",
+        4
+      ],
+      [
+        "Roller",
+        3
+      ],
+      [
+        "Jonglage",
+        2
+      ],
+      [
+        "Magie",
+        1
+      ],
+      [
+        "Séga",
+        1
+      ],
+      [
+        "Voix off",
+        1
+      ]
+    ]
+  },
+  "participants": [
+    {
+      "numero": 1,
+      "prenom": "Alicia",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "Théâtre",
+      "musique": "Lilly Shine Divine",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 2,
+      "prenom": "Alioune",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Scène des talents",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Scène des talents"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 3,
+      "prenom": "Alya CM2",
+      "total": 2,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 4,
+      "prenom": "Alya CP",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 5,
+      "prenom": "Arthur",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Scène des talents",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Scène des talents"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 6,
+      "prenom": "Céline",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Chant",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Chant"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 7,
+      "prenom": "Charlotte",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Magie",
+      "scene2": "Théâtre",
+      "musique": "Holla Up",
+      "remarques": "",
+      "scenes_libres": [
+        "Magie",
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 8,
+      "prenom": "Cheïd",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Chant",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Chant"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 9,
+      "prenom": "Clara",
+      "total": 3,
+      "imposees": [
+        "Capoeira"
+      ],
+      "scene1": "Théâtre",
+      "scene2": "Danse",
+      "musique": "Mortel — Adel",
+      "remarques": "",
+      "scenes_libres": [
+        "Théâtre",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 10,
+      "prenom": "Courage",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Jonglage (ballon foot)",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Jonglage (ballon foot)"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 11,
+      "prenom": "Divine",
+      "total": 3,
+      "imposees": [
+        "Capoeira"
+      ],
+      "scene1": "Roller",
+      "scene2": "Danse",
+      "musique": "Mortel — Adel",
+      "remarques": "",
+      "scenes_libres": [
+        "Roller",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 12,
+      "prenom": "Eileen",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Théâtre",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Théâtre"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 13,
+      "prenom": "Elaïa",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Danse",
+      "musique": "SPA — Maître Gims",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 14,
+      "prenom": "Elena",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "Danse",
+      "musique": "SPA — Maître Gims",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 15,
+      "prenom": "Eliam",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Jonglage (ballon foot)",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Jonglage (ballon foot)"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 16,
+      "prenom": "Elvin",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Scène des talents / Danse",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Scène des talents / Danse"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 17,
+      "prenom": "Giulia",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Roller",
+      "scene2": "Gym",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Roller",
+        "Gym"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 18,
+      "prenom": "Grace",
+      "total": 3,
+      "imposees": [
+        "Oh Mama Tetema"
+      ],
+      "scene1": "Capoëira",
+      "scene2": "Gym / Danse",
+      "musique": "Oh Mama Tetema — Master KG",
+      "remarques": "",
+      "scenes_libres": [
+        "Capoëira",
+        "Gym / Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 19,
+      "prenom": "Housna",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 20,
+      "prenom": "Ilina",
+      "total": 1,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [],
+      "alerte": ""
+    },
+    {
+      "numero": 21,
+      "prenom": "Ilona",
+      "total": 1,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [],
+      "alerte": ""
+    },
+    {
+      "numero": 22,
+      "prenom": "Jasmine",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Chant",
+      "scene2": "",
+      "musique": "Gozalo",
+      "remarques": "",
+      "scenes_libres": [
+        "Chant"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 23,
+      "prenom": "Jumana",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Chant",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Chant"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 24,
+      "prenom": "Kaylan",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Scène des talents",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Scène des talents"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 25,
+      "prenom": "Keren",
+      "total": 3,
+      "imposees": [
+        "Oh Mama Tetema"
+      ],
+      "scene1": "Capoëira",
+      "scene2": "Gym",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Capoëira",
+        "Gym"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 26,
+      "prenom": "Keylana",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Danse",
+      "musique": "SPA — Maître Gims",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 27,
+      "prenom": "Lana",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Séga",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Séga"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 28,
+      "prenom": "Léa",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Chant",
+      "scene2": "Danse",
+      "musique": "Gozalo",
+      "remarques": "",
+      "scenes_libres": [
+        "Chant",
+        "Danse"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 29,
+      "prenom": "Leana",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "Théâtre",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 30,
+      "prenom": "Lilly",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Théâtre",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 31,
+      "prenom": "Lina M.",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Chant",
+      "scene2": "Chant + Danse",
+      "musique": "Gozalo",
+      "remarques": "Présence incertaine",
+      "scenes_libres": [
+        "Chant",
+        "Chant + Danse"
+      ],
+      "alerte": "Présence à confirmer"
+    },
+    {
+      "numero": 32,
+      "prenom": "Lina S.",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Danse",
+      "musique": "ns",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 33,
+      "prenom": "Lydia",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Théâtre",
+      "scene2": "Danse",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Théâtre",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 34,
+      "prenom": "Maimouna",
+      "total": 3,
+      "imposees": [
+        "Oh Mama Tetema"
+      ],
+      "scene1": "Capoëira",
+      "scene2": "Chant",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Capoëira",
+        "Chant"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 35,
+      "prenom": "Maissa",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Danse Afro",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse Afro"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 36,
+      "prenom": "Maissaë",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "Rondade/Salto + Afro",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Rondade/Salto + Afro"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 37,
+      "prenom": "Mélina Adenet",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Roller",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Roller"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 38,
+      "prenom": "Mia",
+      "total": 1,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [],
+      "alerte": ""
+    },
+    {
+      "numero": 39,
+      "prenom": "Naïma Nour",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 40,
+      "prenom": "Nayana",
+      "total": 2,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Théâtre",
+      "scene2": "",
+      "musique": "Oh Mama Tetema — Master KG",
+      "remarques": "",
+      "scenes_libres": [
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 41,
+      "prenom": "Orianne",
+      "total": 2,
+      "imposees": [
+        "Oh Mama Tetema"
+      ],
+      "scene1": "Capoëira",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Capoëira"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 42,
+      "prenom": "Ryma",
+      "total": 3,
+      "imposees": [
+        "Capoeira"
+      ],
+      "scene1": "Théâtre",
+      "scene2": "Danse",
+      "musique": "Mortel — Adel",
+      "remarques": "",
+      "scenes_libres": [
+        "Théâtre",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 43,
+      "prenom": "Sasha",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Gym",
+      "scene2": "",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 44,
+      "prenom": "Shine",
+      "total": 2,
+      "imposees": [],
+      "scene1": "Voix off",
+      "scene2": "Théâtre",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Voix off",
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 45,
+      "prenom": "Stella",
+      "total": 1,
+      "imposees": [],
+      "scene1": "Théâtre",
+      "scene2": "",
+      "musique": "Lilly Shine Divine",
+      "remarques": "",
+      "scenes_libres": [
+        "Théâtre"
+      ],
+      "alerte": ""
+    },
+    {
+      "numero": 46,
+      "prenom": "Tania",
+      "total": 3,
+      "imposees": [
+        "Oh Mama Tetema"
+      ],
+      "scene1": "Gym",
+      "scene2": "Danse",
+      "musique": "Oh Mama Tetema — Master KG",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    },
+    {
+      "numero": 47,
+      "prenom": "Yara",
+      "total": 3,
+      "imposees": [
+        "Quinzaine de l'égalité"
+      ],
+      "scene1": "Gym",
+      "scene2": "Danse",
+      "musique": "",
+      "remarques": "",
+      "scenes_libres": [
+        "Gym",
+        "Danse"
+      ],
+      "alerte": "Max atteint"
+    }
+  ]
+}
